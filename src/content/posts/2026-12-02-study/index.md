@@ -4,7 +4,7 @@ date: 2026-12-02
 category: study
 authors: [kagawa]
 description: 犯人は踊るで頭を使い、各々作業を進めた勉強会
-draft: true
+thumbnail: ./photo.jpg
 ---
 
 ## 開催概要
