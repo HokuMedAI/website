@@ -32,6 +32,10 @@
   name: 遠田
   member: enda
 
+- id: kagawa
+  name: 香川
+  member: kagawa
+
 # マスコットのふぐ = AI エージェント (Hermes)。Hermes で書いた記事は、指示した人とふぐの連名にする
 # (例: authors: [yamada, fugu])
 - id: fugu
