@@ -7,4 +7,4 @@ order: 10
 photo: ./photos/matsushita.jpg
 ---
 
-シンギュラリティ
+ギュラリティ先輩
