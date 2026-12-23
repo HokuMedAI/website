@@ -1,5 +1,5 @@
 ---
-title: 12月定期レクチャーとポスターコンペ
+title: ポスターコンペと定期レクチャー
 date: 2026-12-23
 category: feature
 authors: [enda]
