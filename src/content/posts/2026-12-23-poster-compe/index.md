@@ -1,7 +1,7 @@
 ---
 title: 12月定期レクチャーとポスターコンペ
 date: 2026-12-23
-category: lecture
+category: feature
 authors: [enda]
 description: LLM がエージェントになる仕組みのレクチャーのあと、部員が作った北医AI研のポスターで投票をしました
 thumbnail: ./photo.jpg
