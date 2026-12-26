@@ -3,7 +3,7 @@ title: 南北交流会（九州大学との交流）
 date: 2026-12-18
 category: feature
 authors: [nishimura, fugu]
-tags: [交流会]
+tags: [exchange]
 description: 九州大学医学部情報研と、互いの活動や研究を紹介し合いました
 thumbnail: ./photo.jpg
 ---
