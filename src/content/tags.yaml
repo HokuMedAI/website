@@ -7,3 +7,19 @@
 - id: academic-conference
   label: 学術集会
   description: 学術集会・学会に関する記事一覧です
+
+- id: study-session
+  label: もくもく会
+  description: 毎週のもくもく会（勉強会）の記事一覧です
+
+- id: research-meeting
+  label: 研究ミーティング
+  description: 研究ミーティングの記事一覧です
+
+- id: lecture
+  label: 定期レクチャー
+  description: 定期レクチャーの開催報告の記事一覧です
+
+- id: 交流会
+  label: 交流会
+  description: 他大学などとの交流会の記事一覧です
