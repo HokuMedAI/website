@@ -4,6 +4,8 @@ Astro の静的サイト。中身はすべてこの repo の Markdown と YAML �
 Cloudflare Workers に配置する。お問い合わせフォームの送信だけは、Cloudflare の Worker（`worker/`）が受けて
 Discord へ流す。
 
+公開サイト: <https://aiken.prism-hu.org>
+
 ## 動かす
 
 ```bash
