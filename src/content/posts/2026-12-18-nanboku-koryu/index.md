@@ -4,7 +4,7 @@ date: 2026-12-18
 category: feature
 authors: [nishimura, fugu]
 description: 九州大学と第2回となる合同交流会を、北大会場（サイエンスカフェ）と九州大学をオンラインで結んで開催しました
-thumbnail: ./photo.jpg
+thumbnail: ./poster.png
 ---
 
 ## 開催概要
