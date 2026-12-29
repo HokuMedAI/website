@@ -43,6 +43,7 @@ const activities = [
 	},
 	{
 		title: '他大学との交流',
+		href: '/posts/2026-12-18-nanboku-koryu/',
 		image: activityExchange,
 		alt: '北海道大学と九州大学の医学部 AI サークル交流会「南北交流会」（2026年6月26日）のポスター',
 	},
@@ -87,7 +88,10 @@ const photos = [
 		<SectionHead num={num} en="Activities" ja="活動内容" ghost="violet" />
 
 		<div class="cards">
-			{activities.map((a, i) => (
+			{activities.map((a, i) => {
+				const Wrap = a.href ? 'a' : 'div';
+				return (
+				<Wrap class="card-wrap" {...(a.href ? { href: a.href } : {})}>
 				<article class:list={['card', i % 2 === 0 ? 'tone-teal' : 'tone-violet']}>
 					<div class="card-photo">
 						<Image
@@ -117,13 +121,14 @@ const photos = [
 						{i === 3 && (
 							<p>
 								他大学の医療AI団体との合同勉強会を開催することも。
-								<a href="/posts/2026-12-18-nanboku-koryu/">南北交流会の記事を見る →</a>
 								<strong>2026年は九州大学医学部情報研究会とオンラインで二回交流しました！</strong>
 							</p>
 						)}
 					</div>
 				</article>
-			))}
+				</Wrap>
+				);
+			})}
 		</div>
 
 		<!-- 写真のマーキー。同じ並びを 2 回描き、1 組ぶん（-50%）流して継ぎ目なく繰り返す -->
